@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title description">
+  <title id="title">GitHub activity</title>
+  <desc id="description">35 total contributions since July 17, 2026, a current streak of one day on January 1, and a longest streak of three days from August 24 to August 26, 2026.</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111923"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="streak" cx=".35" cy=".25" r=".8">
+      <stop offset="0" stop-color="#2ea043"/>
+      <stop offset="1" stop-color="#238636"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="298" rx="16" fill="url(#card)" stroke="#1f6feb" stroke-width="2"/>
+  <circle cx="32" cy="34" r="5" fill="#3fb950"/>
+  <text x="49" y="40" fill="#f0f6fc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="650">GitHub activity</text>
+  <path d="M1 63H959" stroke="#30363d"/>
+
+  <path d="M320 83V273M640 83V273" stroke="#484f58"/>
+
+  <g text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="160" y="113" fill="#8b949e" font-size="14" font-weight="600" letter-spacing=".7">TOTAL CONTRIBUTIONS</text>
+    <text x="160" y="174" fill="#f0f6fc" font-size="48" font-weight="700">35</text>
+    <text x="160" y="207" fill="#8b949e" font-size="13">Jul 17, 2026 - Present</text>
+
+    <text x="800" y="113" fill="#8b949e" font-size="14" font-weight="600" letter-spacing=".7">LONGEST STREAK</text>
+    <text x="800" y="174" fill="#f0f6fc" font-size="48" font-weight="700">3</text>
+    <text x="800" y="207" fill="#8b949e" font-size="13">Aug 24, 2026 - Aug 26, 2026</text>
+  </g>
+
+  <path d="M482 82c2 11-8 15-5 25-4-2-6-5-5-10-7 6-10 13-9 21 1 11 8 18 18 18 10 0 17-8 17-18 0-13-10-23-16-36z" fill="#58a6ff"/>
+  <path d="M481 111c1 4-4 7-3 11 0 2 2 4 4 4 3 0 5-2 5-5 0-4-3-7-6-10z" fill="#dbeafe"/>
+  <circle cx="480" cy="172" r="43" fill="url(#streak)" stroke="#3fb950" stroke-width="2"/>
+  <circle cx="480" cy="172" r="50" fill="none" stroke="#238636" stroke-opacity=".22" stroke-width="8"/>
+  <text x="480" y="183" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="750" text-anchor="middle">1</text>
+  <text x="480" y="244" fill="#58a6ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="650" text-anchor="middle">Current Streak</text>
+  <text x="480" y="267" fill="#8b949e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle">Jan 1</text>
+</svg>

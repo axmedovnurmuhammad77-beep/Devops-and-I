@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>GitHub activity</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgb(31 111 235 / 10%), transparent 48%),
+        #0d1117;
+    }
+
+    .activity-card {
+      width: min(100%, 780px);
+      overflow: hidden;
+      border: 1px solid #1f6feb;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #111923, #0d1117 65%);
+      box-shadow: 0 16px 48px rgb(1 4 9 / 48%), 0 0 28px rgb(31 111 235 / 9%);
+    }
+
+    .card-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+      padding: 19px 24px;
+      border-bottom: 1px solid #30363d;
+      color: #f0f6fc;
+      font-size: 16px;
+      font-weight: 650;
+      letter-spacing: 0.01em;
+    }
+
+    .heading-mark {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #3fb950;
+      box-shadow: 0 0 12px rgb(63 185 80 / 60%);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      min-height: 224px;
+      padding: 27px 12px;
+    }
+
+    .stat {
+      position: relative;
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 12px;
+      text-align: center;
+    }
+
+    .stat + .stat::before {
+      position: absolute;
+      top: 10%;
+      bottom: 10%;
+      left: 0;
+      width: 1px;
+      background: linear-gradient(transparent, #484f58 18%, #484f58 82%, transparent);
+      content: "";
+    }
+
+    .stat-label {
+      min-height: 38px;
+      margin: 0 0 9px;
+      color: #8b949e;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.5;
+      letter-spacing: 0.045em;
+      text-transform: uppercase;
+    }
+
+    .stat-value {
+      margin: 0;
+      color: #f0f6fc;
+      font-size: clamp(32px, 6vw, 42px);
+      font-weight: 700;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-date {
+      margin: 11px 0 0;
+      color: #8b949e;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .streak-stat {
+      justify-content: flex-start;
+      padding-top: 0;
+    }
+
+    .streak-visual {
+      display: grid;
+      justify-items: center;
+      gap: 7px;
+      margin: -1px 0 8px;
+    }
+
+    .flame {
+      width: 27px;
+      height: 31px;
+      overflow: visible;
+      color: #58a6ff;
+      filter: drop-shadow(0 0 7px rgb(88 166 255 / 45%));
+      transform-origin: 50% 90%;
+    }
+
+    .streak-button {
+      display: grid;
+      width: 82px;
+      height: 82px;
+      place-items: center;
+      padding: 0;
+      border: 1px solid #3fb950;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 25%, #2ea043, #238636 72%);
+      box-shadow: 0 0 0 5px rgb(35 134 54 / 12%), 0 0 25px rgb(35 134 54 / 28%);
+      color: #fff;
+      cursor: pointer;
+      font: inherit;
+      transition: box-shadow 180ms ease, filter 180ms ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .streak-button:hover {
+      filter: brightness(1.1);
+      box-shadow: 0 0 0 6px rgb(35 134 54 / 18%), 0 0 32px rgb(35 134 54 / 42%);
+    }
+
+    .streak-button:focus-visible {
+      outline: 2px solid #58a6ff;
+      outline-offset: 5px;
+    }
+
+    .streak-count {
+      font-size: 31px;
+      font-weight: 750;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .streak-label {
+      margin: 1px 0 0;
+      color: #58a6ff;
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    .streak-date {
+      margin-top: 4px;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 14px;
+      }
+
+      .card-heading {
+        padding: 16px 18px;
+      }
+
+      .stats-grid {
+        min-height: 205px;
+        padding: 23px 4px;
+      }
+
+      .stat {
+        padding-right: 7px;
+        padding-left: 7px;
+      }
+
+      .stat-label {
+        min-height: 36px;
+        font-size: 10px;
+        letter-spacing: 0.025em;
+      }
+
+      .stat-date {
+        font-size: 10px;
+      }
+
+      .streak-button {
+        width: 70px;
+        height: 70px;
+      }
+
+      .streak-count {
+        font-size: 27px;
+      }
+
+      .streak-label {
+        font-size: 11px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="activity-card" aria-labelledby="card-title">
+    <h1 class="card-heading" id="card-title">
+      <span class="heading-mark" aria-hidden="true"></span>
+      GitHub activity
+    </h1>
+
+    <section class="stats-grid" aria-label="GitHub contribution statistics">
+      <article class="stat">
+        <h2 class="stat-label">Total Contributions</h2>
+        <p class="stat-value">35</p>
+        <p class="stat-date">Jul 17, 2026 - Present</p>
+      </article>
+
+      <article class="stat streak-stat">
+        <div class="streak-visual">
+          <svg class="flame" viewBox="0 0 24 30" role="img" aria-label="Flame">
+            <path fill="currentColor" d="M13.2 1.2c.7 5.2-3.7 6.5-2.2 11.1-1.6-.7-2.5-2.2-2.4-4.1C5.4 11 3.8 14.2 4.2 18c.5 5.1 3.9 8.3 8 8.3 4.7 0 7.8-3.4 7.8-8.1 0-5.8-4.4-10.2-6.8-17z"/>
+            <path fill="#dbeafe" d="M12.7 14.2c.2 2-1.8 3.2-1.6 5.2.1 1.1.8 1.8 1.8 1.8 1.4 0 2.2-1.1 2.2-2.6 0-1.7-1.2-3.2-2.4-4.4z"/>
+          </svg>
+          <button class="streak-button" id="streak-button" type="button" aria-label="Animate current streak: 1 day">
+            <span class="streak-count">1</span>
+          </button>
+        </div>
+        <h2 class="streak-label">Current Streak</h2>
+        <p class="stat-date streak-date">Jan 1</p>
+      </article>
+
+      <article class="stat">
+        <h2 class="stat-label">Longest Streak</h2>
+        <p class="stat-value">3</p>
+        <p class="stat-date">Aug 24, 2026 - Aug 26, 2026</p>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    const streakButton = document.querySelector("#streak-button");
+    const flame = document.querySelector(".flame");
+    let circleAnimation;
+    let flameAnimation;
+
+    streakButton.addEventListener("click", () => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+      }
+
+      circleAnimation?.cancel();
+      flameAnimation?.cancel();
+
+      circleAnimation = streakButton.animate(
+        [
+          { transform: "rotate(0deg)" },
+          { transform: "rotate(360deg)" }
+        ],
+        {
+          duration: 850,
+          easing: "cubic-bezier(0.22, 0.68, 0.22, 1)"
+        }
+      );
+
+      flameAnimation = flame.animate(
+        [
+          {
+            transform: "translateY(0) scale(1) rotate(0deg)",
+            filter: "drop-shadow(0 0 5px rgb(88 166 255 / 35%))",
+            offset: 0
+          },
+          {
+            transform: "translateY(-8px) scale(1.35) rotate(-9deg)",
+            filter: "drop-shadow(0 0 16px rgb(88 166 255 / 95%))",
+            offset: 0.4
+          },
+          {
+            transform: "translateY(1px) scale(0.96) rotate(7deg)",
+            filter: "drop-shadow(0 0 10px rgb(88 166 255 / 75%))",
+            offset: 0.72
+          },
+          {
+            transform: "translateY(0) scale(1) rotate(0deg)",
+            filter: "drop-shadow(0 0 5px rgb(88 166 255 / 35%))",
+            offset: 1
+          }
+        ],
+        {
+          duration: 850,
+          easing: "ease-in-out"
+        }
+      );
+    });
+  </script>
+</body>
+</html>

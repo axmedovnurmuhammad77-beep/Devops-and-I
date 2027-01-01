@@ -124,12 +124,11 @@ git push
 
 ## GitHub activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=axmedovnurmuhammad77-beep&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=238636&rank_icon=github" height="165" alt="GitHub profile statistics">
-  <img src="https://streak-stats.demolab.com?user=axmedovnurmuhammad77-beep&hide_border=true&background=0d1117&ring=238636&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" height="165" alt="GitHub contribution streak">
-</div>
+<p align="center">
+  <img src="./assets/github-activity.svg" alt="GitHub activity: 35 total contributions, current streak of 1 day, and longest streak of 3 days" width="100%">
+</p>
 
-<p align="center"><sub>If a stats, streak, badge, or typing image does not load, the service may be unavailable or blocked. The profile and project information above remains readable without external images.</sub></p>
+<p align="center"><sub>This README uses a local static SVG so the card stays readable if external stats services are unavailable. Download <a href="./github-activity.html">the standalone HTML card</a> and open it locally for the clickable animation; GitHub does not run JavaScript embedded in a README.</sub></p>
 
 ## Beyond the terminal
 
