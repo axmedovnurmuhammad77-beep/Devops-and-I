@@ -128,7 +128,7 @@ git push
   <img src="./assets/github-activity.svg" alt="GitHub activity: 35 total contributions, current streak of 1 day, and longest streak of 3 days" width="100%">
 </p>
 
-<p align="center"><sub>This README uses a local static SVG so the card stays readable if external stats services are unavailable. Download <a href="./github-activity.html">the standalone HTML card</a> and open it locally for the clickable animation; GitHub does not run JavaScript embedded in a README.</sub></p>
+<p align="center"><sub>This README uses a local static SVG so the card stays readable if external stats services are unavailable. Download <a href="./github-activity.html">the standalone HTML card</a> and open it locally to click the circle and orbit the flame; GitHub does not run JavaScript embedded in a README.</sub></p>
 
 ## Beyond the terminal
 
