@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Nurmuhammad Axmedov — Linux, Python, and DevOps</title>
+  <desc id="description">A dark animated banner with a glowing blue and green terminal-inspired design.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#101b2a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#238636" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#58a6ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#238636" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#background)"/>
+  <circle cx="1020" cy="50" r="220" fill="url(#glow)">
+    <animate attributeName="opacity" values=".4;1;.4" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M0 235H1200" stroke="#21262d"/>
+  <path d="M0 235H1200" stroke="url(#line)" stroke-width="2" stroke-dasharray="160 1040">
+    <animate attributeName="stroke-dashoffset" from="1200" to="0" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">
+    <circle cx="38" cy="34" r="5" fill="#f85149"/>
+    <circle cx="58" cy="34" r="5" fill="#d29922"/>
+    <circle cx="78" cy="34" r="5" fill="#3fb950"/>
+    <text x="104" y="39">~/learning/Devops-and-I</text>
+  </g>
+  <text x="62" y="126" fill="#f0f6fc" font-family="Inter, Segoe UI, sans-serif" font-size="42" font-weight="700">Curiosity → Code → Reliable Deployments</text>
+  <text x="64" y="168" fill="#8b949e" font-family="Inter, Segoe UI, sans-serif" font-size="20">Linux · Bash · Python · Git · DevOps</text>
+  <g fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17">
+    <text x="64" y="209">$ learn --build --test</text>
+    <rect x="273" y="193" width="10" height="20" rx="1" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g fill="#238636" opacity=".55">
+    <circle cx="1080" cy="110" r="3"/>
+    <circle cx="1110" cy="148" r="2"/>
+    <circle cx="1040" cy="190" r="2"/>
+    <circle cx="1148" cy="82" r="2"/>
+  </g>
+</svg>
