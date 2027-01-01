@@ -5,7 +5,7 @@
 <div align="center">
   <h1>Hi, I'm Nurmuhammad Axmedov 👋</h1>
   <a href="https://github.com/axmedovnurmuhammad77-beep">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&lines=14-year-old+student+from+Uzbekistan;Learning+Linux%2C+Python%2C+and+DevOps;Building+my+first+DevOps+projects;One+step+closer+to+reliable+deployments" alt="Typing animation introducing Nurmuhammad and his learning journey">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&lines=15-year-old+student+from+Uzbekistan;Learning+Linux%2C+Python%2C+and+DevOps;Building+my+first+DevOps+projects;One+step+closer+to+reliable+deployments" alt="Typing animation introducing Nurmuhammad and his learning journey">
   </a>
 
   <p>
@@ -17,7 +17,7 @@
 
 ## About me
 
-I'm a 14-year-old student from Uzbekistan, learning how software is built, tested, and deployed. I like understanding the ideas behind the commands—not just copying them—and I learn best by combining theory with hands-on practice.
+I'm a 15-year-old student from Uzbekistan, learning how software is built, tested, and deployed. I like understanding the ideas behind the commands—not just copying them—and I learn best by combining theory with hands-on practice.
 
 Right now, **[`Devops-and-I`](https://github.com/axmedovnurmuhammad77-beep/Devops-and-I)** is my learning space for DevOps and CI/CD. I'm working toward dependable, well-tested deployments, one small project at a time.
 
