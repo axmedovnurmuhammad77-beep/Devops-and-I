@@ -1,6 +1,8 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Animated dark banner: Nurmuhammad Axmedov — learning Linux, Python, and DevOps" width="100%">
+<p align="center">
+  <img src="./assets/banner.png" alt="Nurmuhammad Axmedov - DevOps Banner" width="100%" />
+</p>
 
+<div align="center">
   <h1>Hi, I'm Nurmuhammad Axmedov 👋</h1>
   <a href="https://github.com/axmedovnurmuhammad77-beep">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&lines=14-year-old+student+from+Uzbekistan;Learning+Linux%2C+Python%2C+and+DevOps;Building+my+first+DevOps+projects;One+step+closer+to+reliable+deployments" alt="Typing animation introducing Nurmuhammad and his learning journey">
