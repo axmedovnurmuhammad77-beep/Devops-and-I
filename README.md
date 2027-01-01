@@ -8,10 +8,10 @@
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&lines=15-year-old+student+from+Uzbekistan;Learning+Linux%2C+Python%2C+and+DevOps;Building+my+first+DevOps+projects;One+step+closer+to+reliable+deployments" alt="Typing animation introducing Nurmuhammad and his learning journey">
   </a>
 
-  <p>
-    <img src="https://img.shields.io/badge/Focus-DevOps%20%26%20CI%2FCD-238636?style=for-the-badge&logo=github&logoColor=white" alt="Focus: DevOps and CI/CD">
-    <img src="https://img.shields.io/badge/Environment-Linux-58a6ff?style=for-the-badge&logo=linux&logoColor=white" alt="Environment: Linux">
-    <img src="https://img.shields.io/badge/Currently%20learning-Python-3572A5?style=for-the-badge&logo=python&logoColor=white" alt="Currently learning Python">
+  <p align="center">
+    <a href="#my-devops-learning-loop"><img src="https://img.shields.io/badge/Focus-DevOps%20%26%20CI%2FCD-238636?style=for-the-badge&logo=github&logoColor=white" alt="Focus: DevOps and CI/CD"></a>
+    <a href="https://www.kernel.org/"><img src="https://img.shields.io/badge/Environment-Linux-58a6ff?style=for-the-badge&logo=linux&logoColor=white" alt="Environment: Linux"></a>
+    <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Currently%20learning-Python-3572A5?style=for-the-badge&logo=python&logoColor=white" alt="Currently learning Python"></a>
   </p>
 </div>
 
@@ -32,15 +32,15 @@ Right now, **[`Devops-and-I`](https://github.com/axmedovnurmuhammad77-beep/Devop
 
 ### Tools on my learning path
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux">
-  <img src="https://img.shields.io/badge/Bash-0D1117?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Bash">
-  <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub">
-  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
-  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/CI%2FCD-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF" alt="CI/CD">
+<p align="center">
+  <a href="https://www.kernel.org/"><img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux"></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://img.shields.io/badge/Bash-0D1117?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Bash"></a>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032" alt="Git"></a>
+  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python"></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"></a>
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/CI%2FCD-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF" alt="CI/CD"></a>
 </p>
 
 ## My DevOps learning loop
@@ -56,6 +56,57 @@ flowchart LR
     F --> G[Review and improve]
     G --> A
 ```
+
+<details>
+  <summary>CI/CD &amp; Docker deployment flow</summary>
+
+```mermaid
+flowchart LR
+    Code[Write code] --> Push[Git push]
+    Push --> Actions[GitHub Actions]
+    Actions --> Tests[Automated tests]
+    Tests --> Build[Docker build]
+    Build --> Deploy[Deploy]
+    Deploy --> Monitor[Monitor]
+    Tests -. Fix failures .-> Code
+```
+
+</details>
+
+<details>
+  <summary>My daily learning roadmap</summary>
+
+```mermaid
+flowchart LR
+    Linux["Linux and Bash<br/>Done"] --> Git["Git and GitHub"]
+    Git --> Python["Python<br/>In Progress"]
+    Python --> Containers["Docker and PostgreSQL"]
+    Containers --> CICD["Full CI/CD"]
+    classDef done fill:#238636,stroke:#3fb950,color:#ffffff
+    classDef active fill:#1f6feb,stroke:#58a6ff,color:#ffffff
+    classDef next fill:#161b22,stroke:#30363d,color:#c9d1d9
+    class Linux done
+    class Python active
+    class Git,Containers,CICD next
+```
+
+</details>
+
+<details>
+  <summary>Simple Git branching workflow</summary>
+
+```mermaid
+flowchart LR
+    MainStart["main: stable code"] --> Merge["Merge after approval"]
+    FeatureStart["feature: create branch"] --> FeatureWork["Implement and push changes"]
+    FeatureWork --> PR["Open pull request"]
+    PR --> Review{"Review approved?"}
+    Review -->|Yes| Merge
+    Review -->|Changes requested| FeatureWork
+    Merge --> MainEnd["main: updated"]
+```
+
+</details>
 
 ## A little terminal time
 
